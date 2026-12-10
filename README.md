@@ -1,0 +1,2 @@
+# ADAPTIVE-STREET-LIGHT-CONTROL-USING-TIME-AND-ENVIRONMENTAL-ILLUMINATION
+An intelligent streetlight control system using LPC2148, RTC, and LDR sensors to automate streetlight ON/OFF operations based on user-configurable time schedules and environmental illumination. Features an interrupt-driven menu system for configuring RTC and streetlight timings, helping reduce power consumption and improve energy efficiency.
