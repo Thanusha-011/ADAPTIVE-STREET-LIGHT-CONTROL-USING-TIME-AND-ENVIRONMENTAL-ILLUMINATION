@@ -100,6 +100,73 @@ The following table describes the different source files and their functions in 
 | `Startup.s` | Microcontroller startup and initialization code |
 
 ## 10. Project Outputs
+### 10.1 Proteus Simulation Output
+The following image shows the complete circuit simulation of the Adaptive Street Light Control System using the LPC2148 ARM7 microcontroller in Proteus.
+![Proteus Simulation Output](streetlight_project.png)
+### 10.2 Hardware Implementation Output
+The following image shows the hardware implementation of the Adaptive Street Light Control System using the LPC2148 ARM7 development board.
+![Hardware Implementation Output](streetlight_project_hw.jpeg)
+## 11. Advantages
+
+- **Energy Saving:** Reduces unnecessary electricity consumption by automatically controlling street lights.
+- **Automatic Operation:** Operates street lights based on programmed time and environmental illumination conditions.
+- **Real-Time Monitoring:** Displays current time, date, LDR sensor readings and light status on the LCD.
+- **Reduced Human Intervention:** Minimizes the need for manual street light switching.
+- **Improved Efficiency:** Uses sensor-based control to optimize street light operation.
+- **Time-Based Control:** Uses the internal RTC to manage street light ON/OFF schedules.
+- **User-Friendly Interface:** Provides a 4x4 keypad and LCD for user interaction and menu navigation.
+- **Flexible Control:** Allows user interaction through the external interrupt switch (EINT0).
+- **Reliable Operation:** Uses the LPC2148 ARM7 microcontroller for centralized system control.
+- **Cost Effectiveness:** Helps reduce electricity wastage and operating costs.
+## 12. Applications
+
+- **Smart City Street Lighting:** Used for automatic street light control in smart city infrastructure.
+- **Highways and Expressways:** Helps manage street lighting based on time and environmental illumination.
+- **Residential Areas:** Can be used for automatic lighting control in streets and residential colonies.
+- **Parking Areas:** Suitable for controlling lighting in public and private parking spaces.
+- **Industrial Areas:** Can be implemented for automatic lighting management in industrial premises.
+- **College and University Campuses:** Useful for controlling outdoor lighting in educational institutions.
+- **Public Parks:** Helps automate lighting in parks and recreational areas.
+- **Railway Stations and Bus Stands:** Can be applied to manage outdoor lighting in public transportation areas.
+- **Rural Street Lighting:** Useful for automating street lights in villages and rural roads.
+- **Commercial Buildings:** Can be adapted for automatic outdoor lighting management.
+## 13. Future Enhancements
+
+- **IoT Integration:** Integrate IoT technology to monitor and control street lights through the internet.
+- **Mobile Application:** Develop a mobile application for remote monitoring and control of street lights.
+- **Wireless Communication:** Implement Wi-Fi, Bluetooth or GSM modules for wireless communication.
+- **Cloud Data Storage:** Store street light operating data and sensor readings in cloud platforms for analysis.
+- **Motion Detection:** Integrate PIR sensors to detect vehicle and pedestrian movement and adjust street light operation accordingly.
+- **Solar Power Integration:** Use solar panels as an alternative energy source to improve energy efficiency.
+- **Fault Detection:** Implement automatic fault detection to identify damaged LEDs or sensor failures.
+- **Centralized Monitoring:** Develop a centralized monitoring system to manage multiple street lights from a single location.
+- **Energy Consumption Monitoring:** Add energy measurement features to monitor and analyze electricity consumption.
+- **Automatic Brightness Control:** Implement PWM-based brightness adjustment according to surrounding illumination and traffic conditions.
+## 14. Conclusion
+The Adaptive Street Light Control System using Time and Environmental Illumination successfully demonstrates an intelligent and energy-efficient approach to street light automation using the LPC2148 ARM7 microcontroller.
+The system integrates an LDR sensor, ADC, internal RTC, LCD, 4x4 matrix keypad, external interrupt and LED control to provide automatic street light management based on environmental illumination and programmed time conditions.
+The project provides real-time monitoring through the LCD and user interaction through the keypad and interrupt switch. By reducing unnecessary street light operation and minimizing manual intervention, the system helps conserve electrical energy and improve operational efficiency.
+Overall, this project demonstrates the effective use of embedded C programming, sensor interfacing, real-time clock operation and peripheral communication in developing a smart street lighting solution. It can also serve as a foundation for future enhancements such as IoT integration, wireless monitoring and centralized street light management.
+
+## 15. GitHub Repository
+This repository contains the complete source code, header files, project documentation, block diagram, circuit diagram, Proteus simulation output and hardware implementation images.
+
+**Project Repository:** (https://github.com/Thanushaande/ADAPTIVE-STREET-LIGHT-CONTROL-USING-TIME-AND-ENVIRONMENTAL-ILLUMINATION)
+
+**Project Title:** Adaptive Street Light Control Using Time and Environmental Illumination
+
+**Microcontroller:** LPC2148 ARM7
+
+**Programming Language:** Embedded C
+
+**Simulation Software:** Proteus
+
+**Development Environment:** Keil µVision
+
+
+
+
+
 
 
 
